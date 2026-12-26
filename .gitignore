@@ -1,0 +1,11 @@
+# Only the code, run instructions and results go in the repository.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/src/
+!/results/
+
+__pycache__/
+*.pyc
+results/logs/

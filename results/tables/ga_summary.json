@@ -1,0 +1,24 @@
+{
+  "full": {
+    "n_candidates": 230,
+    "n_selected": 106,
+    "selected_by_group": {
+      "aggregated": 30,
+      "embedding": 25,
+      "local": 50,
+      "risk_score": 1
+    },
+    "ga_time_s": 548.3218676659999,
+    "fitness_evaluations": 277
+  },
+  "raw": {
+    "n_candidates": 165,
+    "n_selected": 87,
+    "selected_by_group": {
+      "aggregated": 41,
+      "local": 46
+    },
+    "ga_time_s": 400.93736862000014,
+    "fitness_evaluations": 266
+  }
+}
