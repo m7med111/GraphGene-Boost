@@ -1,4 +1,5 @@
-# Tested with Python 3.13 on Windows 11, CPU only (8 cores, 8 GB RAM).
+# Experiments were run on Google Colab (Python 3.13, Linux, CPU only).
+# The pinned versions below come from a local Windows install (Python 3.13).
 # Install PyTorch first (CPU build):
 #   pip install torch --index-url https://download.pytorch.org/whl/cpu
 torch==2.15.0

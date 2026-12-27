@@ -54,7 +54,7 @@ pip install -r requirements.txt
 # optional: keep the ~700 MB raw CSVs outside a synced folder
 export BDA_DATA_DIR=/path/to/data        # PowerShell: $env:BDA_DATA_DIR="C:\path\to\data"
 
-python src/run_all.py          # all stages (~1-2 h on an 8-core laptop CPU)
+python src/run_all.py          # all stages (~2.5-3 h on a Google Colab CPU)
 python src/run_all.py 3 5      # only some stages
 ```
 
